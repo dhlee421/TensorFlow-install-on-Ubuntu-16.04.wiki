@@ -1,8 +1,8 @@
 # TensorFlow Setup on Linux 16.04
 
 **After Install Linux, Upgrade the packages**
-sudo apt-get update
-sudo apt-get upgrade
+    sudo apt-get update
+    sudo apt-get upgrade
 
 **Install nvidia device driver**
 sudo apt-add-repository -y ppa:graphics-drivers/ppa
